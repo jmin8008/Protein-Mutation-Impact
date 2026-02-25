@@ -1,0 +1,51 @@
+# Core AI
+torch
+transformers
+numpy
+pandas
+scipy
+scikit-learn
+tqdm
+regex
+
+# LLM & API
+anthropic
+ollama
+huggingface_hub
+tokenizers
+safetensors
+
+# Web Automation
+playwright
+selenium
+undetected-chromedriver
+webdriver-manager
+beautifulsoup4
+
+# Async & Network
+requests
+httpx
+httpcore
+anyio
+trio
+websockets
+aiofiles
+
+# Utils
+python-dotenv
+python-dateutil
+pytz
+PyYAML
+Jinja2
+pydantic
+openpyxl
+PyPDF2
+pytest
+pytest-asyncio
+
+# Web Server (새로 추가됨)
+fastapi
+uvicorn[standard]
+
+# Bio/Science (새로 추가됨)
+biopython
